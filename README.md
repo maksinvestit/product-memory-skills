@@ -278,3 +278,9 @@ The agent may maintain links, frontmatter, indexes, logs, drafts, MOCs, deduplic
 ## Freshness and evidence policy
 
 Skills that answer current ecosystem questions should use fresh sources. Skills that argue for adoption should distinguish direct LLM-Wiki evidence, adjacent evidence from RAG/memory/context-engineering work, criticism-derived residual risks, and the user's own pilot metrics.
+
+## Credits
+
+Original LLM-Wiki toolkit: [po4yka](https://github.com/po4yka/llm-wiki-skills), used under the [MIT license](LICENSE).
+
+Product-memory adaptation, evidence-to-decision workflow, domain schema, templates and synthetic evaluation scenario: **Maksim Demchenko**.
